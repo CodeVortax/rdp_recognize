@@ -1,0 +1,211 @@
+{
+  "run_timestamp": "2026-11-30T12:30:41.453221",
+  "total": 20,
+  "summary": {
+    "AUTH_FAILED": 4,
+    "UNREACHABLE": 15,
+    "ERROR": 1
+  },
+  "results": [
+    {
+      "ip": "176.97.114.211",
+      "port": 3389,
+      "username": "2TBSJTP6O2\\Administrator",
+      "status": "AUTH_FAILED",
+      "screenshot": "screenshots/2026-11-30/176.97.114.211_3389_2TBSJTP6O2\\Administrator_122956_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_LOGON_FAILURE",
+      "timestamp": "2026-11-30T12:29:56.898566",
+      "duration_seconds": 2.18
+    },
+    {
+      "ip": "95.81.125.249",
+      "port": 3389,
+      "username": "VM-E3E1A306-A78\\admin",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/95.81.125.249_3389_VM-E3E1A306-A78\\admin_122956_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:29:56.893320",
+      "duration_seconds": 10.38
+    },
+    {
+      "ip": "156.248.74.25",
+      "port": 3389,
+      "username": "DESKTOP-Q3SM1I2\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/156.248.74.25_3389_DESKTOP-Q3SM1I2\\Administrator_122956_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:29:56.895354",
+      "duration_seconds": 10.39
+    },
+    {
+      "ip": "45.127.32.21",
+      "port": 3389,
+      "username": "MICROSOFT-PC\\Admin",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/45.127.32.21_3389_MICROSOFT-PC\\Admin_122956_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:29:56.900222",
+      "duration_seconds": 10.39
+    },
+    {
+      "ip": "74.81.54.92",
+      "port": 3389,
+      "username": "DESKTOP-ND2D0PT\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/74.81.54.92_3389_DESKTOP-ND2D0PT\\Administrator_122959_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:29:59.242411",
+      "duration_seconds": 10.15
+    },
+    {
+      "ip": "103.114.161.92",
+      "port": 3389,
+      "username": "WIN-JG1E0O7FSBS\\Administrator",
+      "status": "AUTH_FAILED",
+      "screenshot": "screenshots/2026-11-30/103.114.161.92_3389_WIN-JG1E0O7FSBS\\Administrator_123007_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_LOGON_FAILURE",
+      "timestamp": "2026-11-30T12:30:07.364194",
+      "duration_seconds": 2.3
+    },
+    {
+      "ip": "152.32.209.167",
+      "port": 3389,
+      "username": "10-7-3-205\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/152.32.209.167_3389_10-7-3-205\\Administrator_123007_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:07.379718",
+      "duration_seconds": 10.23
+    },
+    {
+      "ip": "154.221.18.228",
+      "port": 3389,
+      "username": "YISU-6A22A6E4DB\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/154.221.18.228_3389_YISU-6A22A6E4DB\\Administrator_123007_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:07.412281",
+      "duration_seconds": 10.21
+    },
+    {
+      "ip": "165.154.59.204",
+      "port": 3389,
+      "username": "10-56-211-203\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/165.154.59.204_3389_10-56-211-203\\Administrator_123009_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:09.468548",
+      "duration_seconds": 10.15
+    },
+    {
+      "ip": "172.197.162.162",
+      "port": 3389,
+      "username": "WIN-ACDDKEB1RKC\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/172.197.162.162_3389_WIN-ACDDKEB1RKC\\Administrator_123009_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:09.733942",
+      "duration_seconds": 10.17
+    },
+    {
+      "ip": "103.27.157.168",
+      "port": 3389,
+      "username": "VM-ACAEF674-88F\\admin",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/103.27.157.168_3389_VM-ACAEF674-88F\\admin_123019_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:19.694891",
+      "duration_seconds": 0.27
+    },
+    {
+      "ip": "43.156.136.90",
+      "port": 3389,
+      "username": "10_3_0_3\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/43.156.136.90_3389_10_3_0_3\\Administrator_123019_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:19.976598",
+      "duration_seconds": 0.41
+    },
+    {
+      "ip": "45.207.206.247",
+      "port": 3389,
+      "username": "C20260529207296\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/45.207.206.247_3389_C20260529207296\\Administrator_123020_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:20.456115",
+      "duration_seconds": 0.39
+    },
+    {
+      "ip": "38.76.184.92",
+      "port": 3389,
+      "username": "SER843424684879\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/38.76.184.92_3389_SER843424684879\\Administrator_123017_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:17.678736",
+      "duration_seconds": 10.17
+    },
+    {
+      "ip": "185.176.94.41",
+      "port": 3389,
+      "username": "VM-6F717C28-399\\admin",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/185.176.94.41_3389_VM-6F717C28-399\\admin_123017_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:17.697712",
+      "duration_seconds": 10.2
+    },
+    {
+      "ip": "103.233.255.197",
+      "port": 3389,
+      "username": "C20230827265726\\Administrator",
+      "status": "ERROR",
+      "screenshot": "screenshots/2026-11-30/103.233.255.197_3389_C20230827265726\\Administrator_123027_ERROR.png",
+      "message": "Unknown exit code: 143",
+      "timestamp": "2026-11-30T12:30:27.968310",
+      "duration_seconds": 1.19
+    },
+    {
+      "ip": "43.135.112.24",
+      "port": 3389,
+      "username": "10_5_0_15\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/43.135.112.24_3389_10_5_0_15\\Administrator_123020_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:20.048734",
+      "duration_seconds": 10.18
+    },
+    {
+      "ip": "47.84.224.117",
+      "port": 3389,
+      "username": "IZ0EDOEJ446PUTZ\\Administrator",
+      "status": "UNREACHABLE",
+      "screenshot": "screenshots/2026-11-30/47.84.224.117_3389_IZ0EDOEJ446PUTZ\\Administrator_123020_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_CONNECT_FAILED",
+      "timestamp": "2026-11-30T12:30:20.915772",
+      "duration_seconds": 10.16
+    },
+    {
+      "ip": "149.28.155.27",
+      "port": 3389,
+      "username": "WIN-UMRCM5A385J\\Administrator",
+      "status": "AUTH_FAILED",
+      "screenshot": "screenshots/2026-11-30/149.28.155.27_3389_WIN-UMRCM5A385J\\Administrator_123030_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_LOGON_FAILURE",
+      "timestamp": "2026-11-30T12:30:30.296560",
+      "duration_seconds": 4.71
+    },
+    {
+      "ip": "152.32.212.24",
+      "port": 3389,
+      "username": "10-7-5-37\\Administrator",
+      "status": "AUTH_FAILED",
+      "screenshot": "screenshots/2026-11-30/152.32.212.24_3389_10-7-5-37\\Administrator_123035_ERROR.png",
+      "message": "Matched pattern: ERRCONNECT_LOGON_FAILURE",
+      "timestamp": "2026-11-30T12:30:35.076026",
+      "duration_seconds": 2.54
+    }
+  ]
+}
